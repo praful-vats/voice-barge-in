@@ -1,6 +1,6 @@
 # Delayed-channel voice control
 
-This repository measures what happens when a user interrupts a distributed voice agent. It includes a deterministic simulator, a WebRTC browser testbed, a word-level playback experiment, a durable mock tool receiver, a trace observatory and the manuscript. Open `paper/build/main.pdf` for the paper and `BUILD_STATUS.md` for the release decision.
+This repository measures what happens when a user interrupts a distributed voice agent. It includes a deterministic simulator, a WebRTC browser testbed, a word-level playback experiment, a durable mock tool receiver, a trace observatory and the manuscript. Read [the working paper](paper/build/main.pdf), browse [the LaTeX source](paper/main.tex), or see [the verification status](BUILD_STATUS.md).
 
 ## Start here
 

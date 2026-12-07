@@ -1,8 +1,9 @@
 \documentclass[11pt]{article}
 \usepackage[margin=1in]{geometry}
 \usepackage{graphicx,booktabs,amsmath,amsfonts}
+\usepackage[hidelinks]{hyperref}
 \title{Delayed-Channel Barge-In Control and Causal State Reconciliation for Full-Duplex Voice Agents}
-\author{Research working draft}
+\author{Praful Vats\\Independent Researcher}
 \date{}
 \begin{document}
 \maketitle
@@ -42,6 +43,7 @@ The adaptive rule failed the joint criterion on the synthetic workload. Quantile
     
 The receiver study has few speakers, digits, delay regimes and hosts. A single reference waveform can produce ambiguous matches after codec or timing changes. Receipt tones can survive loss of the speech they accompany. An audio-graph observation precedes hardware buffering; physical rendering and human comprehension require independent measurements. The proof constrains trusted ranges; it does not supply that trust.
 \section{Reproducibility and disclosures}
+The \href{https://github.com/praful-vats/Delayed-Channel-Barge-In-Control-and-Causal-State-Reconciliation-for-Full-Duplex-Voice-Agents}{GitHub repository} contains the code and experimental evidence for this paper.
 The artifact ships the waveform fixtures with attribution, raw recordings, trial plans, scored windows, receipt journals, the sealed synthetic cohort and the scripts that regenerate each table. The generated evidence index records run IDs and input hashes. Source recordings and derivative digit audio carry the FSDD attribution and share-alike terms. An AI coding assistant contributed software, analyses and manuscript text. Independent review and final author responsibility remain outstanding.
 \section{Conclusion}
 The measured controller operating point gives no support for an improvement under this workload. A conservative prefix can prevent unsupported retention if the client can certify its source ranges. The digit study makes that premise testable at a specific graph boundary, including a case where markers and speech can disagree.

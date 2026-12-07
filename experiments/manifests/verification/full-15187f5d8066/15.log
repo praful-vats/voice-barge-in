@@ -1,0 +1,15 @@
+note: "version 2" Tectonic command-line interface activated
+note: using only cached resource files
+note: Running TeX ...
+Fontconfig error: Cannot load default config file: No such file: (null)
+note: Running BibTeX on main.aux ...
+note: Rerunning TeX because bibtex was run ...
+note: Running xdvipdfmx ...
+note: Writing `C:\Users\ishuv\AppData\Local\Temp\tmpidx0v6lr\tmp7_7___km\main.pdf` (59.982421875 KiB)
+note: Writing `C:\Users\ishuv\AppData\Local\Temp\tmpidx0v6lr\tmp7_7___km\main.log` (11.611328125 KiB)
+note: Writing `C:\Users\ishuv\AppData\Local\Temp\tmpidx0v6lr\tmp7_7___km\main.bbl` (1.83984375 KiB)
+note: Writing `C:\Users\ishuv\AppData\Local\Temp\tmpidx0v6lr\tmp7_7___km\main.out` (2.8818359375 KiB)
+note: Writing `C:\Users\ishuv\AppData\Local\Temp\tmpidx0v6lr\tmp7_7___km\main.blg` (191 B)
+note: Writing `C:\Users\ishuv\AppData\Local\Temp\tmpidx0v6lr\tmp7_7___km\main.aux` (3.2294921875 KiB)
+Verified manuscript and bibliography: C:\Users\ishuv\AppData\Local\Temp\tmpidx0v6lr\build\main.pdf
+Verified isolated TeX source archive: C:\Users\ishuv\OneDrive\Desktop\research\delayed-channel-voice-control\experiments\manifests\verification\full-15187f5d8066\manuscript-source.zip 0b8b22762ea8c8d7b61546f1b29cbf7cb9c8313621f3df8b75952e461ed4ad5f

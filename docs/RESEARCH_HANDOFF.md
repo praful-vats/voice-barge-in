@@ -1,6 +1,6 @@
 # Research handoff
 
-The current paper and exact TeX sources have both compiled. The technical reproduction for this revision is full-4dba6eb8e45f. The earlier full-clean.log records a historical Tectonic bundle failure. The successful receipts are separate.
+The current paper and exact TeX sources have both compiled. The technical reproduction for the manuscript with its GitHub link is full-15187f5d8066. The earlier full-clean.log records a historical Tectonic bundle failure. The successful receipts are separate.
 
 ## Inspect a finding
 

@@ -1,0 +1,203 @@
+{
+  "started": "2026-12-07T02:24:23.386064+00:00",
+  "state": "passed",
+  "steps": [
+    {
+      "command": [
+        "python",
+        "scripts/workflow.py",
+        "test"
+      ],
+      "exit": 0,
+      "log": "00.log",
+      "sha256": "22e22fb8f8a1b37dc34df1117d11b2b69d21eb67af063fa1c0bce5d9d5aa83e5"
+    },
+    {
+      "command": [
+        "python",
+        "scripts/workflow.py",
+        "formal-check"
+      ],
+      "exit": 0,
+      "log": "01.log",
+      "sha256": "edad037c2d3f6a06b5866021a305e226e8ea023956c780ef671a42a809e86ece"
+    },
+    {
+      "command": [
+        "python",
+        "scripts/workflow.py",
+        "benchmark",
+        "--freeze"
+      ],
+      "exit": 0,
+      "log": "02.log",
+      "sha256": "34b5b3ef519d6a8498f0853efac8fe18046932ab7eb65289dd20f7d16e2c2941"
+    },
+    {
+      "command": [
+        "python",
+        "scripts/workflow.py",
+        "benchmark",
+        "--run-frozen",
+        "C:\\Users\\ishuv\\AppData\\Local\\Temp\\dcvc-clean-qbqz3b7o\\research\\experiments\\manifests\\freeze-4fa5d14af491b6f8.json"
+      ],
+      "exit": 0,
+      "log": "03.log",
+      "sha256": "831538efa7278864d0e98686472b7e33f041e84787493f8510a5d7670a75aacf"
+    },
+    {
+      "command": [
+        "python",
+        "scripts/workflow.py",
+        "benchmark",
+        "--config",
+        "experiments/configs/replication.json",
+        "--freeze"
+      ],
+      "exit": 0,
+      "log": "04.log",
+      "sha256": "5c2315208bf02599d1f85fa76a696221fb64f886536170ae015279bca80683b8"
+    },
+    {
+      "command": [
+        "python",
+        "scripts/workflow.py",
+        "benchmark",
+        "--config",
+        "experiments/configs/replication.json",
+        "--run-frozen",
+        "C:\\Users\\ishuv\\AppData\\Local\\Temp\\dcvc-clean-qbqz3b7o\\research\\experiments\\manifests\\freeze-90c2ee0249430678.json"
+      ],
+      "exit": 0,
+      "log": "05.log",
+      "sha256": "b00c695522e6f93620e8c4139ad3d590c2e640ec4809d120795407457afcb134"
+    },
+    {
+      "command": [
+        "python",
+        "scripts/replication.py",
+        "analyze",
+        "experiments/manifests/replication-3e4c1ebbbd30.json"
+      ],
+      "exit": 0,
+      "log": "06.log",
+      "sha256": "43223bce183824dbd900f531d2ba51afdd8e23c6ef7853af5257b286964d379c"
+    },
+    {
+      "command": [
+        "python",
+        "testbed/words/run.py",
+        "score",
+        "experiments/word-trials/evaluation-44ab300da8b8"
+      ],
+      "exit": 0,
+      "log": "07.log",
+      "sha256": "9c5f4bb9afd9263c2f266b38e3655a36dcf7d8087335b29e5a3b5e47683e945b"
+    },
+    {
+      "command": [
+        "python",
+        "experiments/analysis/transport.py"
+      ],
+      "exit": 0,
+      "log": "08.log",
+      "sha256": "5675f40fa7a89778fc1aa098c3ba4fcc4794be9dc9d79f559f9a1a7fb0fa9f3f"
+    },
+    {
+      "command": [
+        "python",
+        "experiments/analysis/tool_study.py"
+      ],
+      "exit": 0,
+      "log": "09.log",
+      "sha256": "e70b3696cd6e5ba1841aeb3a8e1e5d6bb572050ae88aa03a4dfb965e42ee24a3"
+    },
+    {
+      "command": [
+        "python",
+        "experiments/analysis/paper_assets.py",
+        "experiments/manifests/exploratory-366bde960f72.json"
+      ],
+      "exit": 0,
+      "log": "10.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "python",
+        "experiments/analysis/supplement.py",
+        "experiments/manifests/exploratory-366bde960f72.json",
+        "experiments/word-trials/evaluation-44ab300da8b8"
+      ],
+      "exit": 0,
+      "log": "11.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "python",
+        "experiments/analysis/costs.py",
+        "summarize",
+        "experiments/results/costs-word-v1.csv"
+      ],
+      "exit": 0,
+      "log": "12.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "python",
+        "experiments/analysis/figures_extra.py",
+        "experiments/manifests/exploratory-366bde960f72.json"
+      ],
+      "exit": 0,
+      "log": "13.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "python",
+        "scripts/workflow.py",
+        "paper"
+      ],
+      "exit": 0,
+      "log": "14.log",
+      "sha256": "510b1d21d36a9f60108efe2192724171bd8ac91a7fbdb5eedd7e565c41098471"
+    },
+    {
+      "command": [
+        "python",
+        "scripts/submission_source.py",
+        "C:\\Users\\ishuv\\OneDrive\\Desktop\\research\\delayed-channel-voice-control\\experiments\\manifests\\verification\\full-15187f5d8066\\manuscript-source.zip"
+      ],
+      "exit": 0,
+      "log": "15.log",
+      "sha256": "ebd3f9a7b8ca59a7d23f7faf52430e4595eb93aacb500ae939c10d1e5be9ae16"
+    }
+  ],
+  "canonical_csv_sha256": "31e43aea4f4a817e133b7ff4a18fa7931aa6bc3a3ae681621f7d0324b5f6f218",
+  "rows": 80000,
+  "published_run": "exploratory-366bde960f72",
+  "replayed_run": "exploratory-f99087d023d5",
+  "replication": {
+    "published_run": "replication-3e4c1ebbbd30",
+    "replayed_run": "replication-547d9a0bc11e",
+    "rows": 80000,
+    "csv_sha256": "2af1b4932b928a3c93b7ccdf3c45ecdc34e9f2f4c8acbba2506c77109e52c199"
+  },
+  "source_archive_sha256": "0b8b22762ea8c8d7b61546f1b29cbf7cb9c8313621f3df8b75952e461ed4ad5f",
+  "rebuilt": {
+    "paper/build/main.pdf": "f79db9467df7feac50ee6ba98bd7bdfa49fed9c8ce3e3100ee2c8dd3d164bbc4",
+    "paper/build/main.bbl": "cbfc5b0358837d9e0a9b292ae2dbd8776bb77c0acd8297238f26f582f14af8d2",
+    "paper/generated/results.tex": "bb9e0c7cc66c4d5be9930d704f2a5d5bd684ba3242b327cff28f97b269542f85",
+    "paper/generated/secondary.tex": "dc0c280787b49aae4889d88b891c3f6108600b2550b3d157c8575ef6f5a7a87a",
+    "paper/generated/words.tex": "eb48660a689cf019b4ef5df7bba6716931a01678c6e81429e0b2c7da800225b4",
+    "paper/generated/transport.tex": "6cd2783ab2fd8c0435dca37214be81a556368a25bb42edfdc7f516caab9a4be9",
+    "paper/generated/effects.tex": "d52e00dec18764d98062011bac1617fd275a87a7543c28f2fff8a9d807b388b9",
+    "paper/generated/evidence.json": "f9f248fadd6df1a12b8575193df91071654d3fd09769b4b428a7de44e73e97a5",
+    "paper/claim_index.csv": "88a06285c30a7e68f69cb840fa1d9d7c369c235d05dede3c003f0fe50049843f",
+    "paper/generated/replication.tex": "b484d498f6a3325a3741923ab3d40e323eab82522b3391868612fb90e75ebe46",
+    "paper/generated/costs.tex": "f48ce10447a9376c83bd2978a70ea1c83794a37a792405ed5eb739df9b5baad0"
+  },
+  "ended": "2026-12-07T02:25:49.627023+00:00"
+}
