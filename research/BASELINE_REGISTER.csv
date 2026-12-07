@@ -1,0 +1,9 @@
+method,site,input,rule,qualification
+A,server,binary acoustic cue,three consecutive positives,synthetic VAD
+B,server,five most recent cues,four of five positive,static window feature classifier
+C,server,persistent odds,fixed plus/minus three log odds,misspecified iid SPRT under correlated generator
+D,server,cue and ping RTT,two positives above 120 ms else three,network heuristic
+E,client,same cue before transport,three consecutive positives,local gate and compute placement
+F,server,cue plus ping and known remaining schedule,finite-horizon grid DP,RTT half is an uncertain predictor only
+F-blind,server,same cue and horizon,DP fixed two-frame delay,matched ablation
+oracle,client,true intent and onset,immediate local interrupt,privileged reference
