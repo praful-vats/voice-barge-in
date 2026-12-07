@@ -1,0 +1,10 @@
+date,source,query_or_locator,scope,disposition
+2026-12-05,web index,barge-in detection spoken dialogue incremental decision latency backchannels barge in detection cost latency paper ISCA,empirical methods,Bekal and Selfridge selected for direct review
+2026-12-05,web index,network delay aware barge in voice agent playout acknowledgements interruption Cloud realtime agent speculative tool calls rollback paper full duplex VoiceBench interruption benchmark,closest benchmark,Telnyx onset SIP harness identified
+2026-12-05,OpenAI realtime guide,conversation.item.truncate,behavior,prior played-duration truncation confirmed
+2026-12-05,LiveKit tool docs,background,behavior,interrupted work can continue
+2026-12-05,ISCA ACL Twilio IETF W3C,primary records opened,scope,see comparison matrix; unperformed database searches stay open
+2026-12-05,GitHub pinned code,LiveKit agent_activity.py and Pipecat Inworld tts.py,code-level comparator,revision identifiers and call sites in FRAMEWORK_COMPARISON.md
+2026-12-05,IEEE and ACM web indexes,networked control delays and conversational interruption,background,related survey and workshop screened without claiming a complete search
+2026-12-05,Crossref,DOI lookup for Wald sequential tests,metadata,direct API retrieval unavailable; corroborated by indexed records and DOI resolver
+2026-12-05,ACL and arXiv,Anthology records and Full-Duplex-Bench v4 author list,metadata,checked canonical records and corrected versioned attribution

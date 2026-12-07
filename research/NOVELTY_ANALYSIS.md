@@ -1,0 +1,4 @@
+# Contribution decision
+Withdraw novelty claims for barge-in detection, recovery by played duration, incremental dialogue state and external idempotency. Selfridge and Bekal are detection comparators; a matched fixed-evidence controller isolates transport information. OpenAI is the closest documented duration-truncation comparator. A single scalar endpoint cannot encode an interior missing interval. LiveKit and transactional outboxes supply the effect comparator. Test receiver outcomes and progress when authorization exists independently of playback.
+
+The potentially defensible contribution is a comparative protocol and failure characterization under named observation boundaries. Cross-method synthetic performance cannot establish a superior speech detector. Categories remain provisional: cs.DC if the distributed protocol dominates; cs.SD for a speech evaluation with independent audio evidence. No production novelty or first claim.

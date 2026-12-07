@@ -1,0 +1,7 @@
+# Source-level comparison, 5 December 2026
+
+LiveKit Agents at commit 6598cbc48cf5b2d1ebdc5b8da3b41eb72679956b passes the playback position converted to integer milliseconds to truncation in agent_activity.py. This establishes a scalar API argument at this call site. Determining how a specific output adapter derives that position requires its own instrumentation. [Pinned source, line 5367](https://github.com/livekit/agents/blob/6598cbc48cf5b2d1ebdc5b8da3b41eb72679956b/livekit-agents/livekit/agents/voice/agent_activity.py#L5367)
+
+Pipecat at commit f1e675f28cf576aca3d2516696e2e82d14bf131a has an explicit fallback for missing word timestamps in its Inworld TTS service. The project has a public issue discussing the ambiguous case after interruption. The behavior is provider- and configuration-specific. [Pinned code](https://github.com/pipecat-ai/pipecat/blob/f1e675f28cf576aca3d2516696e2e82d14bf131a/src/pipecat/services/inworld/tts.py#L1008) · [Issue 5303](https://github.com/pipecat-ai/pipecat/issues/5303)
+
+Neither framework was benchmarked in our comparison. The scalar comparator is a controlled abstraction of a truncation interface. The range reducer measures a different guarantee under trusted positive source evidence. The independent word experiment tests one way that guarantee can fail when a marker survives speech removal. Existing implementations already associate interruptions with partial conversational state; the manuscript makes no priority claim.
