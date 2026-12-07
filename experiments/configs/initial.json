@@ -1,0 +1,9 @@
+{
+  "protocol": "DCVC-S1",
+  "tier": "exploratory",
+  "sessions": 10000,
+  "first_seed": 1000000,
+  "bootstrap": 999,
+  "mixture": "balanced profiles; natural H1 frequency",
+  "version": 1
+}

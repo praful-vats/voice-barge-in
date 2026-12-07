@@ -1,0 +1,9 @@
+{
+  "freeze": "5dd36e91494d3d7b",
+  "inputs": {
+    "experiments/configs/replication.json": "8bc6b5dda5e6004b8370d4ae41247a95c4718c387e47043376102beaaad38d87",
+    "research/REPLICATION_PROTOCOL.md": "a73a854f1dd14b5a80cafbbd525c6afbaa1972aa7425bc56302dd59914e389d0",
+    "scripts/replication.py": "ce9b70eb8976a063c948e10a53c8c707ca92359f013c1a1250212739a1cc377d",
+    "src/voice_control/analysis.py": "bedb1ee70b182800b6bb4ca5207a6f4ffd6c66a3aa74ee8e5c700cf01caf83a1"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "config": "experiments/configs/smoke.json",
+  "hashes": {
+    "experiments/configs/profiles.json": "2166f445137c4cddc640911de4e3a0f399aa98b7fd5f5ae982ea1e683189fa8c",
+    "experiments/configs/smoke.json": "9bfb88679171dc32caeccb68ad265ec4c300dd3984b53f53f4348926cc0e4f79",
+    "formal/check_models.py": "f8d3ee5869b78874748b71bee88f13682a500ae8c5a71298795d00cc3e3e8ed5",
+    "research/EXPERIMENT_PROTOCOL.md": "7e3f8013167964c50a5d241d5914b67460a1e6894cddc64ca93489a95d470e1b",
+    "research/rq_matrix.csv": "65699364e5085998715d682ebb71434b688bd35f12b5cf1ec7d01c82f0c12245",
+    "scripts/verify_stage.py": "b182bc2dcab81521675ea145c526d93738669088e649ac6d4de8d1c9ece53cd6",
+    "scripts/workflow.py": "89ec51fd3ddc8f95ac44382fcfcb81027251e8b782866d42c789cd0d072bb06c",
+    "src/voice_control/__init__.py": "07f163e636ed102e9df668c240f6707df2372c0021352ab431acdcace90693f1",
+    "src/voice_control/analysis.py": "bedb1ee70b182800b6bb4ca5207a6f4ffd6c66a3aa74ee8e5c700cf01caf83a1",
+    "src/voice_control/controllers.py": "4cf3d56242a691763063cd98491352b961342fa66a7303007d4d7d8efff1ffa4",
+    "src/voice_control/effects.py": "17ee1e3ebb7347c32a9c483d520d4d7e5fd3e51df0cf0aa9e609bd51862fd26e",
+    "src/voice_control/experiments.py": "d878dd29d915f9b28b57a1e5947c7794e10529e61498369f960f15b66adb5305",
+    "src/voice_control/horizons.py": "2f1405715f4120544309101601d66b2c8326eabbe69835e66506502ae128f1ba",
+    "src/voice_control/replay.py": "ac44867b4b0df607e4c7edc602363add28577c1dc4654b770cfd87e22bebfa0f",
+    "src/voice_control/simulator.py": "30e885907cc3fb890a6cf4ddb01907d263552ddb8637da25a6c6c0c0e5e3fdf9",
+    "tests/test_core.py": "951539a9de199d1808f79c6e3e50966ec74bf4f476d3a663251c1fc3447ae2ad",
+    "tests/test_inference.py": "3d50901b9756df13cf3bbf77a736c1e56e6a07b0332ecdc4f90ba4d50027a38c"
+  },
+  "key": "81cabdd8db454a38",
+  "utc": "2026-12-04T20:38:56.069576+00:00"
+}

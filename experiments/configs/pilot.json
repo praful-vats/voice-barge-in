@@ -1,0 +1,8 @@
+{
+  "protocol": "DCVC-S1",
+  "tier": "pilot",
+  "sessions": 110,
+  "first_seed": 10000,
+  "bootstrap": 99,
+  "version": 1
+}

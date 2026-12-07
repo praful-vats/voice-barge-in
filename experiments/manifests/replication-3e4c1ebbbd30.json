@@ -1,0 +1,28 @@
+{
+  "attempted": 10000,
+  "config": {
+    "bootstrap": 999,
+    "first_seed": 3500000,
+    "mixture": "same generator and round-robin profiles as S1",
+    "protocol": "DCVC-S2",
+    "sessions": 10000,
+    "tier": "replication",
+    "version": 1
+  },
+  "cpu": "Intel64 Family 6 Model 142 Stepping 10, GenuineIntel",
+  "cpu_count": 8,
+  "ended": "2026-12-05T02:41:56.506290+00:00",
+  "freeze": "5dd36e91494d3d7b",
+  "git": "uncommitted snapshot; per-file hashes in freeze",
+  "hashes": {
+    "sessions.csv.gz": "adcd80ccec9688d4c64a2427f392880c77bc1e9a903af7a59d29faaee200ee26",
+    "trace.json": "d786522bd203afe8787ee31dd9f96ce03caf12ce59b40471691cfe32e57d9678"
+  },
+  "platform": "Windows-11-10.0.22621-SP0",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "rows": 80000,
+  "run": "replication-3e4c1ebbbd30",
+  "started": "2026-12-05T02:41:10.598903+00:00",
+  "status": "complete",
+  "wall_s": 45.69835130000138
+}

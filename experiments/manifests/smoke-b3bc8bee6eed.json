@@ -1,0 +1,27 @@
+{
+  "attempted": 11,
+  "config": {
+    "bootstrap": 49,
+    "first_seed": 1100,
+    "protocol": "DCVC-S1",
+    "sessions": 11,
+    "tier": "smoke",
+    "version": 1
+  },
+  "cpu": "Intel64 Family 6 Model 142 Stepping 10, GenuineIntel",
+  "cpu_count": 8,
+  "ended": "2026-12-04T20:38:56.591766+00:00",
+  "freeze": "81cabdd8db454a38",
+  "git": "uncommitted snapshot; per-file hashes in freeze",
+  "hashes": {
+    "sessions.csv.gz": "6fd2be8dda16f661ef772155b01027f64be7e419bcf3080f303e2df27309a974",
+    "trace.json": "6e4fab81968b4336fce72fdc4bf6aca4c11116dbf66693cae72a2cb86a25d5d1"
+  },
+  "platform": "Windows-11-10.0.22621-SP0",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "rows": 88,
+  "run": "smoke-b3bc8bee6eed",
+  "started": "2026-12-04T20:38:56.200922+00:00",
+  "status": "complete",
+  "wall_s": 0.17423679999774322
+}

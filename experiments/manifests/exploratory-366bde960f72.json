@@ -1,0 +1,28 @@
+{
+  "attempted": 10000,
+  "config": {
+    "bootstrap": 999,
+    "first_seed": 1000000,
+    "mixture": "balanced profiles; natural H1 frequency",
+    "protocol": "DCVC-S1",
+    "sessions": 10000,
+    "tier": "exploratory",
+    "version": 1
+  },
+  "cpu": "Intel64 Family 6 Model 142 Stepping 10, GenuineIntel",
+  "cpu_count": 8,
+  "ended": "2026-12-04T20:39:32.698378+00:00",
+  "freeze": "49216569458c0b91",
+  "git": "uncommitted snapshot; per-file hashes in freeze",
+  "hashes": {
+    "sessions.csv.gz": "110cf34437ee7a425af910b1a16e6b115f518380e0a2197dfa1e8a4fa57fe629",
+    "trace.json": "da69badffcf769237691ac163399f76faed8b6a2bc8912c16962bb05bb348887"
+  },
+  "platform": "Windows-11-10.0.22621-SP0",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "rows": 80000,
+  "run": "exploratory-366bde960f72",
+  "started": "2026-12-04T20:38:58.835344+00:00",
+  "status": "complete",
+  "wall_s": 33.67671580001479
+}

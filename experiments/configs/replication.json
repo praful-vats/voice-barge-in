@@ -1,0 +1,9 @@
+{
+  "protocol": "DCVC-S2",
+  "tier": "replication",
+  "sessions": 10000,
+  "first_seed": 3500000,
+  "bootstrap": 999,
+  "mixture": "same generator and round-robin profiles as S1",
+  "version": 1
+}

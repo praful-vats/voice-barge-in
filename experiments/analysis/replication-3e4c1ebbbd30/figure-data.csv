@@ -1,0 +1,9 @@
+method,false_risk,p95_overlap_ms,cohort,run
+A,0.2905541844289881,360,h0 risk; h1 nearest-rank quantile,replication-3e4c1ebbbd30
+B,0.18712138209558,360,h0 risk; h1 nearest-rank quantile,replication-3e4c1ebbbd30
+C,0.1121830827911151,440,h0 risk; h1 nearest-rank quantile,replication-3e4c1ebbbd30
+D,0.39555754992147185,340,h0 risk; h1 nearest-rank quantile,replication-3e4c1ebbbd30
+E,0.37401839802557774,192,h0 risk; h1 nearest-rank quantile,replication-3e4c1ebbbd30
+F,0.44177698003141125,400,h0 risk; h1 nearest-rank quantile,replication-3e4c1ebbbd30
+F-blind,0.44222571236257574,400,h0 risk; h1 nearest-rank quantile,replication-3e4c1ebbbd30
+oracle,0.0,12,h0 risk; h1 nearest-rank quantile,replication-3e4c1ebbbd30

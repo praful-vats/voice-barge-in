@@ -1,0 +1,9 @@
+method,false_risk,p95_overlap_ms,cohort,run
+A,0.125,300,h0 risk; h1 nearest-rank quantile,smoke-2023de8d576c
+B,0.0,300,h0 risk; h1 nearest-rank quantile,smoke-2023de8d576c
+C,0.0,520,h0 risk; h1 nearest-rank quantile,smoke-2023de8d576c
+D,0.5,300,h0 risk; h1 nearest-rank quantile,smoke-2023de8d576c
+E,0.625,132,h0 risk; h1 nearest-rank quantile,smoke-2023de8d576c
+F,0.5,300,h0 risk; h1 nearest-rank quantile,smoke-2023de8d576c
+F-blind,0.5,300,h0 risk; h1 nearest-rank quantile,smoke-2023de8d576c
+oracle,0.0,12,h0 risk; h1 nearest-rank quantile,smoke-2023de8d576c

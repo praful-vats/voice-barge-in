@@ -1,0 +1,1546 @@
+{
+  "backchannel_ms": [
+    200,
+    260
+  ],
+  "events": [
+    {
+      "frame": 0,
+      "id": 0,
+      "kind": "send",
+      "ms": 0
+    },
+    {
+      "frame": 0,
+      "id": 1,
+      "kind": "receive",
+      "ms": 19
+    },
+    {
+      "frame": 1,
+      "id": 2,
+      "kind": "send",
+      "ms": 20
+    },
+    {
+      "frame": 1,
+      "id": 3,
+      "kind": "receive",
+      "ms": 37
+    },
+    {
+      "frame": 2,
+      "id": 4,
+      "kind": "send",
+      "ms": 40
+    },
+    {
+      "frame": 2,
+      "id": 5,
+      "kind": "receive",
+      "ms": 57
+    },
+    {
+      "frame": 0,
+      "id": 6,
+      "kind": "render",
+      "length_ms": 20,
+      "ms": 59
+    },
+    {
+      "frame": 3,
+      "id": 7,
+      "kind": "send",
+      "ms": 60
+    },
+    {
+      "frame": 3,
+      "id": 8,
+      "kind": "receive",
+      "ms": 76
+    },
+    {
+      "frame": 1,
+      "id": 9,
+      "kind": "render",
+      "length_ms": 20,
+      "ms": 79
+    },
+    {
+      "frame": 4,
+      "id": 10,
+      "kind": "send",
+      "ms": 80
+    },
+    {
+      "frame": 4,
+      "id": 11,
+      "kind": "receive",
+      "ms": 96
+    },
+    {
+      "frame": 2,
+      "id": 12,
+      "kind": "render",
+      "length_ms": 20,
+      "ms": 99
+    },
+    {
+      "frame": 5,
+      "id": 13,
+      "kind": "send",
+      "ms": 100
+    },
+    {
+      "frame": 3,
+      "id": 14,
+      "kind": "render",
+      "length_ms": 20,
+      "ms": 119
+    },
+    {
+      "frame": 5,
+      "id": 15,
+      "kind": "receive",
+      "ms": 119
+    },
+    {
+      "frame": 6,
+      "id": 16,
+      "kind": "send",
+      "ms": 120
+    },
+    {
+      "frame": 6,
+      "id": 17,
+      "kind": "receive",
+      "ms": 136
+    },
+    {
+      "frame": 4,
+      "id": 18,
+      "kind": "render",
+      "length_ms": 20,
+      "ms": 139
+    },
+    {
+      "frame": 7,
+      "id": 19,
+      "kind": "send",
+      "ms": 140
+    },
+    {
+      "id": 20,
+      "kind": "ack",
+      "ms": 153,
+      "ranges_ms": [
+        [
+          0,
+          80
+        ]
+      ]
+    },
+    {
+      "frame": 5,
+      "id": 21,
+      "kind": "render",
+      "length_ms": 20,
+      "ms": 159
+    },
+    {
+      "frame": 8,
+      "id": 22,
+      "kind": "send",
+      "ms": 160
+    },
+    {
+      "frame": 7,
+      "id": 23,
+      "kind": "receive",
+      "ms": 164
+    },
+    {
+      "frame": 6,
+      "id": 24,
+      "kind": "render",
+      "length_ms": 20,
+      "ms": 179
+    },
+    {
+      "frame": 8,
+      "id": 25,
+      "kind": "receive",
+      "ms": 179
+    },
+    {
+      "frame": 9,
+      "id": 26,
+      "kind": "send",
+      "ms": 180
+    },
+    {
+      "frame": 7,
+      "id": 27,
+      "kind": "render",
+      "length_ms": 20,
+      "ms": 199
+    },
+    {
+      "frame": 9,
+      "id": 28,
+      "kind": "receive",
+      "ms": 199
+    },
+    {
+      "frame": 10,
+      "id": 29,
+      "kind": "send",
+      "ms": 200
+    },
+    {
+      "frame": 10,
+      "id": 30,
+      "kind": "receive",
+      "ms": 216
+    },
+    {
+      "frame": 8,
+      "id": 31,
+      "kind": "render",
+      "length_ms": 20,
+      "ms": 219
+    },
+    {
+      "frame": 11,
+      "id": 32,
+      "kind": "send",
+      "ms": 220
+    },
+    {
+      "id": 33,
+      "kind": "ack",
+      "ms": 233,
+      "ranges_ms": [
+        [
+          0,
+          160
+        ]
+      ]
+    },
+    {
+      "action": "wait",
+      "cue": 1,
+      "id": 34,
+      "kind": "observation",
+      "ms": 234,
+      "posterior": 0.72,
+      "rtt_ms": 29,
+      "source_frame": 11
+    },
+    {
+      "frame": 11,
+      "id": 35,
+      "kind": "receive",
+      "ms": 237
+    },
+    {
+      "frame": 9,
+      "id": 36,
+      "kind": "render",
+      "length_ms": 20,
+      "ms": 239
+    },
+    {
+      "frame": 12,
+      "id": 37,
+      "kind": "send",
+      "ms": 240
+    },
+    {
+      "action": "wait",
+      "cue": 1,
+      "id": 38,
+      "kind": "observation",
+      "ms": 254,
+      "posterior": 0.868633,
+      "rtt_ms": 29,
+      "source_frame": 12
+    },
+    {
+      "frame": 12,
+      "id": 39,
+      "kind": "receive",
+      "ms": 256
+    },
+    {
+      "frame": 10,
+      "id": 40,
+      "kind": "render",
+      "length_ms": 20,
+      "ms": 259
+    },
+    {
+      "frame": 13,
+      "id": 41,
+      "kind": "send",
+      "ms": 260
+    },
+    {
+      "action": "wait",
+      "cue": 0,
+      "id": 42,
+      "kind": "observation",
+      "ms": 274,
+      "posterior": 0.72,
+      "rtt_ms": 29,
+      "source_frame": 13
+    },
+    {
+      "frame": 13,
+      "id": 43,
+      "kind": "receive",
+      "ms": 276
+    },
+    {
+      "frame": 11,
+      "id": 44,
+      "kind": "render",
+      "length_ms": 20,
+      "ms": 279
+    },
+    {
+      "frame": 14,
+      "id": 45,
+      "kind": "send",
+      "ms": 280
+    },
+    {
+      "action": "wait",
+      "cue": 0,
+      "id": 46,
+      "kind": "observation",
+      "ms": 295,
+      "posterior": 0.5,
+      "rtt_ms": 29,
+      "source_frame": 14
+    },
+    {
+      "frame": 12,
+      "id": 47,
+      "kind": "render",
+      "length_ms": 20,
+      "ms": 299
+    },
+    {
+      "frame": 14,
+      "id": 48,
+      "kind": "receive",
+      "ms": 299
+    },
+    {
+      "frame": 15,
+      "id": 49,
+      "kind": "send",
+      "ms": 300
+    },
+    {
+      "id": 50,
+      "kind": "ack",
+      "ms": 312,
+      "ranges_ms": [
+        [
+          0,
+          240
+        ]
+      ]
+    },
+    {
+      "action": "wait",
+      "cue": 0,
+      "id": 51,
+      "kind": "observation",
+      "ms": 315,
+      "posterior": 0.28,
+      "rtt_ms": 29,
+      "source_frame": 15
+    },
+    {
+      "frame": 15,
+      "id": 52,
+      "kind": "receive",
+      "ms": 318
+    },
+    {
+      "frame": 13,
+      "id": 53,
+      "kind": "render",
+      "length_ms": 20,
+      "ms": 319
+    },
+    {
+      "frame": 16,
+      "id": 54,
+      "kind": "send",
+      "ms": 320
+    },
+    {
+      "action": "wait",
+      "cue": 0,
+      "id": 55,
+      "kind": "observation",
+      "ms": 333,
+      "posterior": 0.131367,
+      "rtt_ms": 29,
+      "source_frame": 16
+    },
+    {
+      "frame": 16,
+      "id": 56,
+      "kind": "receive",
+      "ms": 336
+    },
+    {
+      "frame": 14,
+      "id": 57,
+      "kind": "render",
+      "length_ms": 20,
+      "ms": 339
+    },
+    {
+      "frame": 17,
+      "id": 58,
+      "kind": "send",
+      "ms": 340
+    },
+    {
+      "action": "wait",
+      "cue": 0,
+      "id": 59,
+      "kind": "observation",
+      "ms": 352,
+      "posterior": 0.055547,
+      "rtt_ms": 29,
+      "source_frame": 17
+    },
+    {
+      "frame": 15,
+      "id": 60,
+      "kind": "render",
+      "length_ms": 20,
+      "ms": 359
+    },
+    {
+      "frame": 17,
+      "id": 61,
+      "kind": "receive",
+      "ms": 359
+    },
+    {
+      "frame": 18,
+      "id": 62,
+      "kind": "send",
+      "ms": 360
+    },
+    {
+      "action": "wait",
+      "cue": 0,
+      "id": 63,
+      "kind": "observation",
+      "ms": 375,
+      "posterior": 0.02236,
+      "rtt_ms": 29,
+      "source_frame": 18
+    },
+    {
+      "frame": 16,
+      "id": 64,
+      "kind": "render",
+      "length_ms": 20,
+      "ms": 379
+    },
+    {
+      "frame": 18,
+      "id": 65,
+      "kind": "receive",
+      "ms": 379
+    },
+    {
+      "frame": 19,
+      "id": 66,
+      "kind": "send",
+      "ms": 380
+    },
+    {
+      "action": "wait",
+      "cue": 0,
+      "id": 67,
+      "kind": "observation",
+      "ms": 392,
+      "posterior": 0.008816,
+      "rtt_ms": 29,
+      "source_frame": 19
+    },
+    {
+      "id": 68,
+      "kind": "ack",
+      "ms": 392,
+      "ranges_ms": [
+        [
+          0,
+          320
+        ]
+      ]
+    },
+    {
+      "frame": 19,
+      "id": 69,
+      "kind": "receive",
+      "ms": 397
+    },
+    {
+      "frame": 17,
+      "id": 70,
+      "kind": "render",
+      "length_ms": 20,
+      "ms": 399
+    },
+    {
+      "frame": 20,
+      "id": 71,
+      "kind": "send",
+      "ms": 400
+    },
+    {
+      "action": "wait",
+      "cue": 0,
+      "id": 72,
+      "kind": "observation",
+      "ms": 413,
+      "posterior": 0.003447,
+      "rtt_ms": 29,
+      "source_frame": 20
+    },
+    {
+      "frame": 20,
+      "id": 73,
+      "kind": "receive",
+      "ms": 416
+    },
+    {
+      "frame": 18,
+      "id": 74,
+      "kind": "render",
+      "length_ms": 20,
+      "ms": 419
+    },
+    {
+      "frame": 21,
+      "id": 75,
+      "kind": "send",
+      "ms": 420
+    },
+    {
+      "action": "wait",
+      "cue": 0,
+      "id": 76,
+      "kind": "observation",
+      "ms": 435,
+      "posterior": 0.001343,
+      "rtt_ms": 29,
+      "source_frame": 21
+    },
+    {
+      "frame": 21,
+      "id": 77,
+      "kind": "receive",
+      "ms": 438
+    },
+    {
+      "frame": 19,
+      "id": 78,
+      "kind": "render",
+      "length_ms": 20,
+      "ms": 439
+    },
+    {
+      "frame": 22,
+      "id": 79,
+      "kind": "send",
+      "ms": 440
+    },
+    {
+      "action": "wait",
+      "cue": 0,
+      "id": 80,
+      "kind": "observation",
+      "ms": 455,
+      "posterior": 0.000523,
+      "rtt_ms": 29,
+      "source_frame": 22
+    },
+    {
+      "frame": 22,
+      "id": 81,
+      "kind": "receive",
+      "ms": 457
+    },
+    {
+      "frame": 20,
+      "id": 82,
+      "kind": "render",
+      "length_ms": 20,
+      "ms": 459
+    },
+    {
+      "frame": 23,
+      "id": 83,
+      "kind": "send",
+      "ms": 460
+    },
+    {
+      "action": "wait",
+      "cue": 0,
+      "id": 84,
+      "kind": "observation",
+      "ms": 472,
+      "posterior": 0.000203,
+      "rtt_ms": 29,
+      "source_frame": 23
+    },
+    {
+      "id": 85,
+      "kind": "ack",
+      "ms": 472,
+      "ranges_ms": [
+        [
+          0,
+          400
+        ]
+      ]
+    },
+    {
+      "frame": 23,
+      "id": 86,
+      "kind": "receive",
+      "ms": 476
+    },
+    {
+      "frame": 21,
+      "id": 87,
+      "kind": "render",
+      "length_ms": 20,
+      "ms": 479
+    },
+    {
+      "frame": 24,
+      "id": 88,
+      "kind": "send",
+      "ms": 480
+    },
+    {
+      "action": "wait",
+      "cue": 0,
+      "id": 89,
+      "kind": "observation",
+      "ms": 495,
+      "posterior": 7.9e-05,
+      "rtt_ms": 29,
+      "source_frame": 24
+    },
+    {
+      "frame": 22,
+      "id": 90,
+      "kind": "render",
+      "length_ms": 20,
+      "ms": 499
+    },
+    {
+      "frame": 24,
+      "id": 91,
+      "kind": "receive",
+      "ms": 499
+    },
+    {
+      "frame": 25,
+      "id": 92,
+      "kind": "send",
+      "ms": 500
+    },
+    {
+      "action": "wait",
+      "cue": 0,
+      "id": 93,
+      "kind": "observation",
+      "ms": 515,
+      "posterior": 3.1e-05,
+      "rtt_ms": 29,
+      "source_frame": 25
+    },
+    {
+      "frame": 23,
+      "id": 94,
+      "kind": "render",
+      "length_ms": 20,
+      "ms": 519
+    },
+    {
+      "frame": 25,
+      "id": 95,
+      "kind": "receive",
+      "ms": 519
+    },
+    {
+      "frame": 26,
+      "id": 96,
+      "kind": "send",
+      "ms": 520
+    },
+    {
+      "action": "wait",
+      "cue": 0,
+      "id": 97,
+      "kind": "observation",
+      "ms": 532,
+      "posterior": 1.2e-05,
+      "rtt_ms": 29,
+      "source_frame": 26
+    },
+    {
+      "frame": 24,
+      "id": 98,
+      "kind": "render",
+      "length_ms": 20,
+      "ms": 539
+    },
+    {
+      "frame": 26,
+      "id": 99,
+      "kind": "receive",
+      "ms": 539
+    },
+    {
+      "frame": 27,
+      "id": 100,
+      "kind": "send",
+      "ms": 540
+    },
+    {
+      "id": 101,
+      "kind": "ack",
+      "ms": 551,
+      "ranges_ms": [
+        [
+          0,
+          480
+        ]
+      ]
+    },
+    {
+      "action": "wait",
+      "cue": 0,
+      "id": 102,
+      "kind": "observation",
+      "ms": 554,
+      "posterior": 5e-06,
+      "rtt_ms": 29,
+      "source_frame": 27
+    },
+    {
+      "frame": 25,
+      "id": 103,
+      "kind": "render",
+      "length_ms": 20,
+      "ms": 559
+    },
+    {
+      "frame": 27,
+      "id": 104,
+      "kind": "receive",
+      "ms": 559
+    },
+    {
+      "frame": 28,
+      "id": 105,
+      "kind": "send",
+      "ms": 560
+    },
+    {
+      "action": "wait",
+      "cue": 0,
+      "id": 106,
+      "kind": "observation",
+      "ms": 572,
+      "posterior": 2e-06,
+      "rtt_ms": 29,
+      "source_frame": 28
+    },
+    {
+      "frame": 28,
+      "id": 107,
+      "kind": "receive",
+      "ms": 576
+    },
+    {
+      "frame": 26,
+      "id": 108,
+      "kind": "render",
+      "length_ms": 20,
+      "ms": 579
+    },
+    {
+      "frame": 29,
+      "id": 109,
+      "kind": "send",
+      "ms": 580
+    },
+    {
+      "action": "wait",
+      "cue": 0,
+      "id": 110,
+      "kind": "observation",
+      "ms": 593,
+      "posterior": 1e-06,
+      "rtt_ms": 29,
+      "source_frame": 29
+    },
+    {
+      "frame": 29,
+      "id": 111,
+      "kind": "receive",
+      "ms": 597
+    },
+    {
+      "frame": 27,
+      "id": 112,
+      "kind": "render",
+      "length_ms": 20,
+      "ms": 599
+    },
+    {
+      "frame": 30,
+      "id": 113,
+      "kind": "send",
+      "ms": 600
+    },
+    {
+      "action": "wait",
+      "cue": 0,
+      "id": 114,
+      "kind": "observation",
+      "ms": 614,
+      "posterior": 0.0,
+      "rtt_ms": 29,
+      "source_frame": 30
+    },
+    {
+      "frame": 28,
+      "id": 115,
+      "kind": "render",
+      "length_ms": 20,
+      "ms": 619
+    },
+    {
+      "frame": 30,
+      "id": 116,
+      "kind": "receive",
+      "ms": 619
+    },
+    {
+      "frame": 31,
+      "id": 117,
+      "kind": "send",
+      "ms": 620
+    },
+    {
+      "id": 118,
+      "kind": "ack",
+      "ms": 632,
+      "ranges_ms": [
+        [
+          0,
+          560
+        ]
+      ]
+    },
+    {
+      "action": "wait",
+      "cue": 0,
+      "id": 119,
+      "kind": "observation",
+      "ms": 634,
+      "posterior": 0.0,
+      "rtt_ms": 29,
+      "source_frame": 31
+    },
+    {
+      "frame": 31,
+      "id": 120,
+      "kind": "receive",
+      "ms": 637
+    },
+    {
+      "frame": 29,
+      "id": 121,
+      "kind": "render",
+      "length_ms": 20,
+      "ms": 639
+    },
+    {
+      "frame": 32,
+      "id": 122,
+      "kind": "send",
+      "ms": 640
+    },
+    {
+      "id": 123,
+      "kind": "user_onset",
+      "label": "interruption",
+      "ms": 640
+    },
+    {
+      "action": "wait",
+      "cue": 0,
+      "id": 124,
+      "kind": "observation",
+      "ms": 655,
+      "posterior": 0.0,
+      "rtt_ms": 29,
+      "source_frame": 32
+    },
+    {
+      "frame": 32,
+      "id": 125,
+      "kind": "receive",
+      "ms": 658
+    },
+    {
+      "frame": 30,
+      "id": 126,
+      "kind": "render",
+      "length_ms": 20,
+      "ms": 659
+    },
+    {
+      "frame": 33,
+      "id": 127,
+      "kind": "send",
+      "ms": 660
+    },
+    {
+      "frame": 31,
+      "id": 128,
+      "kind": "render",
+      "length_ms": 20,
+      "ms": 679
+    },
+    {
+      "action": "wait",
+      "cue": 1,
+      "id": 129,
+      "kind": "observation",
+      "ms": 680,
+      "posterior": 0.0,
+      "rtt_ms": 29,
+      "source_frame": 33
+    },
+    {
+      "frame": 34,
+      "id": 130,
+      "kind": "send",
+      "ms": 680
+    },
+    {
+      "frame": 33,
+      "id": 131,
+      "kind": "receive",
+      "ms": 681
+    },
+    {
+      "action": "wait",
+      "cue": 1,
+      "id": 132,
+      "kind": "observation",
+      "ms": 694,
+      "posterior": 0.0,
+      "rtt_ms": 29,
+      "source_frame": 34
+    },
+    {
+      "frame": 34,
+      "id": 133,
+      "kind": "receive",
+      "ms": 698
+    },
+    {
+      "frame": 32,
+      "id": 134,
+      "kind": "render",
+      "length_ms": 20,
+      "ms": 699
+    },
+    {
+      "frame": 35,
+      "id": 135,
+      "kind": "send",
+      "ms": 700
+    },
+    {
+      "id": 136,
+      "kind": "ack",
+      "ms": 711,
+      "ranges_ms": [
+        [
+          0,
+          640
+        ]
+      ]
+    },
+    {
+      "action": "stop",
+      "cue": 1,
+      "id": 137,
+      "kind": "observation",
+      "ms": 719,
+      "posterior": 1e-06,
+      "rtt_ms": 29,
+      "source_frame": 35
+    },
+    {
+      "id": 138,
+      "kind": "cancel_issued",
+      "method": "A",
+      "ms": 719
+    },
+    {
+      "frame": 33,
+      "id": 139,
+      "kind": "render",
+      "length_ms": 20,
+      "ms": 719
+    },
+    {
+      "frame": 36,
+      "id": 140,
+      "kind": "send",
+      "ms": 720
+    },
+    {
+      "frame": 35,
+      "id": 141,
+      "kind": "receive",
+      "ms": 725
+    },
+    {
+      "id": 142,
+      "kind": "cancel_applied",
+      "ms": 735
+    },
+    {
+      "frame": 34,
+      "id": 143,
+      "kind": "render",
+      "length_ms": 8,
+      "ms": 739
+    },
+    {
+      "frame": 37,
+      "id": 144,
+      "kind": "send",
+      "ms": 740
+    },
+    {
+      "frame": 36,
+      "id": 145,
+      "kind": "receive",
+      "ms": 743
+    },
+    {
+      "frame": 37,
+      "id": 146,
+      "kind": "receive",
+      "ms": 759
+    },
+    {
+      "frame": 38,
+      "id": 147,
+      "kind": "send",
+      "ms": 760
+    },
+    {
+      "frame": 38,
+      "id": 148,
+      "kind": "receive",
+      "ms": 778
+    },
+    {
+      "frame": 39,
+      "id": 149,
+      "kind": "send",
+      "ms": 780
+    },
+    {
+      "id": 150,
+      "kind": "ack",
+      "ms": 796,
+      "ranges_ms": [
+        [
+          0,
+          688
+        ]
+      ]
+    },
+    {
+      "frame": 40,
+      "id": 151,
+      "kind": "send",
+      "ms": 800
+    },
+    {
+      "frame": 39,
+      "id": 152,
+      "kind": "receive",
+      "ms": 805
+    },
+    {
+      "confirmed_words": 4,
+      "id": 153,
+      "kind": "snapshot",
+      "ms": 815,
+      "rendered_words": 4,
+      "words": [
+        "I",
+        "can",
+        "hold",
+        "the",
+        "booking",
+        "until",
+        "tomorrow",
+        "morning"
+      ]
+    },
+    {
+      "frame": 40,
+      "id": 154,
+      "kind": "receive",
+      "ms": 819
+    },
+    {
+      "frame": 41,
+      "id": 155,
+      "kind": "send",
+      "ms": 820
+    },
+    {
+      "frame": 41,
+      "id": 156,
+      "kind": "receive",
+      "ms": 836
+    },
+    {
+      "frame": 42,
+      "id": 157,
+      "kind": "send",
+      "ms": 840
+    },
+    {
+      "frame": 42,
+      "id": 158,
+      "kind": "receive",
+      "ms": 857
+    },
+    {
+      "frame": 43,
+      "id": 159,
+      "kind": "send",
+      "ms": 860
+    },
+    {
+      "id": 160,
+      "kind": "ack",
+      "ms": 872,
+      "ranges_ms": [
+        [
+          0,
+          688
+        ]
+      ]
+    },
+    {
+      "frame": 43,
+      "id": 161,
+      "kind": "receive",
+      "ms": 878
+    },
+    {
+      "frame": 44,
+      "id": 162,
+      "kind": "send",
+      "ms": 880
+    },
+    {
+      "frame": 44,
+      "id": 163,
+      "kind": "receive",
+      "ms": 896
+    },
+    {
+      "frame": 45,
+      "id": 164,
+      "kind": "send",
+      "ms": 900
+    },
+    {
+      "frame": 46,
+      "id": 165,
+      "kind": "send",
+      "ms": 920
+    },
+    {
+      "frame": 45,
+      "id": 166,
+      "kind": "receive",
+      "ms": 923
+    },
+    {
+      "frame": 46,
+      "id": 167,
+      "kind": "receive",
+      "ms": 936
+    },
+    {
+      "frame": 47,
+      "id": 168,
+      "kind": "send",
+      "ms": 940
+    },
+    {
+      "id": 169,
+      "kind": "ack",
+      "ms": 952,
+      "ranges_ms": [
+        [
+          0,
+          688
+        ]
+      ]
+    },
+    {
+      "frame": 47,
+      "id": 170,
+      "kind": "receive",
+      "ms": 960
+    },
+    {
+      "frame": 48,
+      "id": 171,
+      "kind": "send",
+      "ms": 960
+    },
+    {
+      "frame": 49,
+      "id": 172,
+      "kind": "send",
+      "ms": 980
+    },
+    {
+      "frame": 48,
+      "id": 173,
+      "kind": "receive",
+      "ms": 983
+    },
+    {
+      "frame": 50,
+      "id": 174,
+      "kind": "send",
+      "ms": 1000
+    },
+    {
+      "frame": 49,
+      "id": 175,
+      "kind": "receive",
+      "ms": 1004
+    },
+    {
+      "frame": 50,
+      "id": 176,
+      "kind": "receive",
+      "ms": 1018
+    },
+    {
+      "frame": 51,
+      "id": 177,
+      "kind": "send",
+      "ms": 1020
+    },
+    {
+      "id": 178,
+      "kind": "ack",
+      "ms": 1039,
+      "ranges_ms": [
+        [
+          0,
+          688
+        ]
+      ]
+    },
+    {
+      "frame": 52,
+      "id": 179,
+      "kind": "send",
+      "ms": 1040
+    },
+    {
+      "frame": 51,
+      "id": 180,
+      "kind": "receive",
+      "ms": 1042
+    },
+    {
+      "frame": 53,
+      "id": 181,
+      "kind": "send",
+      "ms": 1060
+    },
+    {
+      "frame": 52,
+      "id": 182,
+      "kind": "receive",
+      "ms": 1063
+    },
+    {
+      "frame": 54,
+      "id": 183,
+      "kind": "send",
+      "ms": 1080
+    },
+    {
+      "frame": 53,
+      "id": 184,
+      "kind": "receive",
+      "ms": 1081
+    },
+    {
+      "frame": 54,
+      "id": 185,
+      "kind": "receive",
+      "ms": 1096
+    },
+    {
+      "frame": 55,
+      "id": 186,
+      "kind": "send",
+      "ms": 1100
+    },
+    {
+      "id": 187,
+      "kind": "ack",
+      "ms": 1116,
+      "ranges_ms": [
+        [
+          0,
+          688
+        ]
+      ]
+    },
+    {
+      "frame": 56,
+      "id": 188,
+      "kind": "send",
+      "ms": 1120
+    },
+    {
+      "frame": 55,
+      "id": 189,
+      "kind": "receive",
+      "ms": 1125
+    },
+    {
+      "frame": 56,
+      "id": 190,
+      "kind": "receive",
+      "ms": 1137
+    },
+    {
+      "frame": 57,
+      "id": 191,
+      "kind": "send",
+      "ms": 1140
+    },
+    {
+      "frame": 58,
+      "id": 192,
+      "kind": "send",
+      "ms": 1160
+    },
+    {
+      "frame": 57,
+      "id": 193,
+      "kind": "receive",
+      "ms": 1163
+    },
+    {
+      "frame": 59,
+      "id": 194,
+      "kind": "send",
+      "ms": 1180
+    },
+    {
+      "id": 195,
+      "kind": "user_offset",
+      "ms": 1180
+    },
+    {
+      "frame": 58,
+      "id": 196,
+      "kind": "receive",
+      "ms": 1185
+    },
+    {
+      "id": 197,
+      "kind": "ack",
+      "ms": 1193,
+      "ranges_ms": [
+        [
+          0,
+          688
+        ]
+      ]
+    },
+    {
+      "frame": 60,
+      "id": 198,
+      "kind": "send",
+      "ms": 1200
+    },
+    {
+      "frame": 59,
+      "id": 199,
+      "kind": "receive",
+      "ms": 1204
+    },
+    {
+      "frame": 61,
+      "id": 200,
+      "kind": "send",
+      "ms": 1220
+    },
+    {
+      "frame": 60,
+      "id": 201,
+      "kind": "receive",
+      "ms": 1223
+    },
+    {
+      "frame": 61,
+      "id": 202,
+      "kind": "receive",
+      "ms": 1239
+    },
+    {
+      "frame": 62,
+      "id": 203,
+      "kind": "send",
+      "ms": 1240
+    },
+    {
+      "frame": 63,
+      "id": 204,
+      "kind": "send",
+      "ms": 1260
+    },
+    {
+      "frame": 62,
+      "id": 205,
+      "kind": "receive",
+      "ms": 1263
+    },
+    {
+      "id": 206,
+      "kind": "ack",
+      "ms": 1271,
+      "ranges_ms": [
+        [
+          0,
+          688
+        ]
+      ]
+    },
+    {
+      "frame": 63,
+      "id": 207,
+      "kind": "receive",
+      "ms": 1282
+    },
+    {
+      "id": 208,
+      "kind": "ack",
+      "ms": 1355,
+      "ranges_ms": [
+        [
+          0,
+          688
+        ]
+      ]
+    }
+  ],
+  "profile_config": [
+    12,
+    16,
+    3,
+    0,
+    40
+  ],
+  "row": {
+    "ack_prefix_ms": 688,
+    "apply": 735,
+    "confirmed": 4,
+    "decision": 719,
+    "device_tail_ms": 12,
+    "estimated": 4,
+    "false_stop": 0,
+    "fixed": 3,
+    "generated": 8,
+    "h1": 1,
+    "method": "A",
+    "miss": 0,
+    "overlap_ms": 107,
+    "profile": "broadband",
+    "reference": 4,
+    "render_prefix_ms": 688,
+    "scalar": 4,
+    "seed": 19
+  },
+  "run": "demo-19-broadband-A",
+  "session": 19,
+  "source": "simulation",
+  "tool_audit": {
+    "effects": [
+      [
+        "lookup",
+        "seat availability"
+      ]
+    ],
+    "history": [
+      [
+        "lookup",
+        "prepared"
+      ],
+      [
+        "lookup",
+        "committed"
+      ],
+      [
+        "lookup",
+        "completed"
+      ],
+      [
+        "hold",
+        "prepared"
+      ],
+      [
+        "hold",
+        "cancelled"
+      ]
+    ]
+  }
+}

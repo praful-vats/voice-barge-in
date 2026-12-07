@@ -1,0 +1,18 @@
+{
+  "classification": "secondary descriptive analysis",
+  "contrast": "F minus F-blind; identical evidence and action site",
+  "different_decision_times_or_stop_status": 39,
+  "false_stop_risk_delta": -0.0004514672686230248,
+  "interruptions": 5570,
+  "noninterruptions": 4430,
+  "p95_overlap_delta_ms": 0,
+  "pre_onset_H1": {
+    "A": 31,
+    "F": 168,
+    "F-blind": 168
+  },
+  "pre_onset_denominator": 5570,
+  "run": "exploratory-366bde960f72",
+  "source_sha256": "110cf34437ee7a425af910b1a16e6b115f518380e0a2197dfa1e8a4fa57fe629",
+  "worlds": 10000
+}
