@@ -1,0 +1,2 @@
+# Witnesses
+T1 in THEOREMS.md gives a finite counterexample. For T2, receive [960,1440) before [0,480); a maximum-endpoint reducer certifies the missing prefix. For T3 a partition hides both a crashed client and a continuously playing client behind identical server observations. For effects a provider may commit then lose its reply. A second transport attempt can duplicate an irreversible action without receiver-side deduplication.

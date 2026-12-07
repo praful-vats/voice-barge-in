@@ -1,0 +1,2 @@
+# Assumptions
+Trusted clients, stable identity per epoch, cumulative positive source-backed ranges, known sample rate and conservative word endpoints. Fail-stop components. Atomic SQLite transactions on local disks. Provider dedup keys retained across retries when explicitly specified. No Byzantine or human-perception guarantees. Synthetic packet, acoustic and alignment parameters are author-selected. Receiver progression follows a fixed schedule, not a full implementation of NetEq.

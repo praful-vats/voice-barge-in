@@ -1,0 +1,11 @@
+\section{Distributed model}
+Use half-open source intervals. For user and agent voiced sets $U,A$, overlap in an opportunity window $I$ is $|U\cap A\cap I|$. Each clock has its own epoch and rate. Causal order follows send/receive and local process order \cite{lamport1978}. A cancellation may prevent future graph output while a device buffer drains.
+\subsection{Finite-horizon interruption control}
+Let $p$ be a posterior for persistent interrupting intent, $d$ an estimated actuation delay in frames and $h$ remaining frames. In the surrogate problem,
+\[
+V_h(p)=\min\{c_F(1-p)+p\min(d,h),\quad p+\mathbb{E}[V_{h-1}(p')]\},\qquad V_0=0.
+\]
+We quantize the posterior and conditionally update it on each binary cue. This value function represents a declared loss and observation model.
+For two units remaining and a perfect label one unit later, compare $(1-p)+p\min(d,2)$ with $p\min(1+d,2)$. At $p=3/5$, changing $d$ from zero to $3/2$ changes the minimizer from acting to waiting. Natural termination can therefore reverse the proposed universal direction of threshold adaptation.
+\subsection{Spoken horizon}
+For certified samples $C\subseteq R$ where $R$ is the true eligible rendered set, every interval $[0,x)\subseteq C$ is contained in $R$. Committing only whole units whose latest possible endpoints fall inside this covered prefix preserves prefix safety. Taking the maximum endpoint without requiring coverage fails for an interior hole. Under arbitrary receipt loss a live and a stopped client can produce the same server observation. Bounded clock error alone cannot bound the unheard suffix.

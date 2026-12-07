@@ -1,0 +1,2 @@
+# Scope of verification
+The inequalities for T1 are exact rational calculations. The interval-containment proof in THEOREMS.md covers unbounded prefix sets under positive evidence. formal/check_models.py independently enumerates a four-sample domain and searches for a false receipt under a maximum-endpoint rule. These enumerations exercise the proof; they do not extend its assumptions. The SQLite receiver crash fixture tests local semantics; there is no theorem covering arbitrary external providers.

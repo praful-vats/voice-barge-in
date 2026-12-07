@@ -1,0 +1,6 @@
+# Checked statements
+T1 (finite clipped delay): at p=.6 suppose an extra unit of observation reveals the label perfectly; there are two units left, false stop costs one, true overlap costs one per time unit. Immediate risk is 1-p+p min(d,2). Waiting risk is p min(1+d,2). At d=0 these are .4 and .6. At d=1.5 they are 1.3 and 1.2. The optimal action switches from stop to wait. This disproves a universally expanding stop region without making any empirical acoustic claim.
+
+T2 (conservative prefix): let R be true source-backed rendered samples and A a subset certified by trusted positive receipts. If [0,x) is covered by A then it is covered by R. A word with required interval ending at or before x and known earliest start ≥0 is eligible. Taking the longest contiguous eligible prefix preserves the property under union, reordering and duplicates. Epochs are disjoint. The largest endpoint of a union alone fails this property.
+
+T3 (conditional age): if positive cumulative receipts emit at gaps ≤A, at most k consecutive emissions are lost, successful receipts arrive within D and server scheduling adds ≤P, processing lag is bounded by (k+1)A+D+P after initialization. Converting lag to samples requires a maximum playout rate. Permanent interior holes, partitions, partial alignment and unbounded generation invalidate a universal text divergence bound.
