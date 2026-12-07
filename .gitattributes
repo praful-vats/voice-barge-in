@@ -1,0 +1,7 @@
+# The published manifests hash original file bytes, including line endings.
+* -text
+*.wav binary
+*.gz binary
+*.zip binary
+*.pdf binary
+*.sqlite binary

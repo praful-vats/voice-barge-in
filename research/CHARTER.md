@@ -1,0 +1,2 @@
+# Charter
+One exogenous session is the unit. Paired policies share every offered frame and latent network-state draw. The inferential population is the versioned synthetic generator. Controlled browser trials measure graph behavior in the tested deployment. Human hearing, natural intention and vendor equivalence require separate validation. Null or adverse outcomes are retained. See rq_matrix.csv for decision rules.
