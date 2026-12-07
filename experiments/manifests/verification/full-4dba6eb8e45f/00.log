@@ -1,0 +1,18 @@
+test_ack_permutation (test_core.Core.test_ack_permutation) ... ok
+test_hole_and_partial (test_core.Core.test_hole_and_partial) ... ok
+test_overlap_fixture (test_core.Core.test_overlap_fixture) ... ok
+test_receiver_crash (test_core.Core.test_receiver_crash) ... ok
+test_telemetry_parity (test_core.Core.test_telemetry_parity) ... ok
+test_unapproved_and_cancelled (test_core.Core.test_unapproved_and_cancelled) ... ok
+test_cycle_and_cancel (test_dependencies.ExternalEffects.test_cycle_and_cancel) ... ok
+test_facts_and_predecessors_survive_restart (test_dependencies.ExternalEffects.test_facts_and_predecessors_survive_restart) ... ok
+test_unknown_irreversible_and_retryable (test_dependencies.ExternalEffects.test_unknown_irreversible_and_retryable) ... ok
+test_conservative_oracle (test_inference.Inference.test_conservative_oracle) ... ok
+test_one_step (test_inference.Inference.test_one_step) ... ok
+test_prefix_causality (test_inference.Inference.test_prefix_causality) ... ok
+test_speech_and_marker_only_control (test_word_reference.AudioReference.test_speech_and_marker_only_control) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 1.052s
+
+OK

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "reproduction",
+    "state": "verified",
+    "receipt": "experiments/manifests/verification/full-4dba6eb8e45f/receipt.json",
+    "reason": "Clean offline reproduction of both cohorts, the recorded word study, manuscript and extracted TeX sources."
+  },
+  {
+    "id": "exploratory-and-replication",
+    "state": "verified",
+    "receipt": "experiments/manifests/replication-plan-bf6f11644407-result.json",
+    "reason": "A prospectively fixed, disjoint seed block tested the original controller contrast under the same synthetic population."
+  },
+  {
+    "id": "word-graph",
+    "state": "verified",
+    "receipt": "experiments/word-trials/evaluation-44ab300da8b8/summary.json",
+    "reason": "24 measured held-out calls, an independent software-boundary scorer, explicit uncertainty and controls."
+  },
+  {
+    "id": "local-effects",
+    "state": "verified",
+    "receipt": "experiments/manifests/verification/full-4dba6eb8e45f/00.log",
+    "reason": "Local mock authorization, predecessor gating, compensation failure and ambiguous reply tests passed."
+  },
+  {
+    "id": "discovery",
+    "state": "open",
+    "reason": "Pinned source comparisons are present. Comprehensive database screening and citation chaining remain incomplete."
+  },
+  {
+    "id": "external-validity",
+    "state": "open",
+    "reason": "The user-experience margins, natural-dialogue behavior and physical audio boundary require independent data or narrower final claims."
+  },
+  {
+    "id": "testbed-platform",
+    "state": "open",
+    "reason": "Linux netem execution and provisioned live-model integration remain unverified. WSL distribution enumeration returned E_ACCESSDENIED on this host."
+  },
+  {
+    "id": "observatory-scope",
+    "state": "open",
+    "reason": "Measured trace and word views work. Full stage-level inference and TTS telemetry across six linked scientific views remains partial."
+  },
+  {
+    "id": "review",
+    "state": "open",
+    "reason": "A qualified independent reviewer must evaluate the proof, reference uncertainty and claim boundaries."
+  },
+  {
+    "id": "publication",
+    "state": "open",
+    "reason": "Author name, affiliations, license, category and public submission require author approval."
+  }
+]

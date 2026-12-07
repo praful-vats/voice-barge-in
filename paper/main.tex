@@ -1,0 +1,50 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{graphicx,booktabs,amsmath,amsfonts}
+\title{Delayed-Channel Barge-In Control and Causal State Reconciliation for Full-Duplex Voice Agents}
+\author{Research working draft}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+When a user interrupts a voice agent, the stop decision, the last audio rendered and the last external effect can occur at different times. We replay paired synthetic sessions and instrument two browser peers to measure these differences. A finite-horizon controller missed its joint targets for overlap and false interruptions. Conservative text retention has a prefix safety proof conditional on trustworthy source coverage. A separate study transmits human-recorded digits over WebRTC and tests this premise by selectively removing speech while preserving acoustic markers. The results constrain which observations can support a word commitment at a browser audio graph.
+\end{abstract}
+\section{Problem and prior art}
+An agent can generate content before a client renders it. A tool may already have changed external state by the time the user interrupts. Incremental dialogue processing and continuous barge-in decisions precede this study \cite{schlangen2009,selfridge2013}. Acoustic classification and voice-activity projection address distinct prediction tasks \cite{bekal2022,ekstedt2022}. Prior duplex benchmarks include overlaps and listener backchannels \cite{lin2025}. Realtime conversation APIs expose played-duration truncation \cite{realtime}. LiveKit passes an output playback position into truncation, while Pipecat includes provider-specific fallback handling when word timestamps are unavailable \cite{livekit,pipecat}. We study the implications of incomplete playback evidence under controlled failure conditions.
+\input{sections/mathematical_framework}
+\section{Experimental design}
+The deterministic simulator advances source media in 20\,ms frames. Persistent bursts correlate network impairments, and consecutive acoustic cues can be correlated. Each world supplies both its opportunity label and fixed exogenous observations. Only scoring and the oracle see the label. The measured browser studies use separate audio stimuli and independent receiver recordings.
+\subsection{Interruption policies}
+A stops on three consecutive positive server cues. B requires four positives in a five-cue window. C accumulates a bounded log-likelihood score and absorbs a negative decision at the lower boundary. D reduces the required positive run to two when observed RTT reaches 120\,ms. E uses the same three-cue rule at the client and stops local playback. F uses a finite-horizon posterior grid with estimated delay derived from half the measured RTT and a 12\,ms actuation tail. F-blind uses the same solver with a fixed two-frame delay. The oracle stops at labeled onset locally. E changes the action site. Only the F versus F-blind comparison isolates access to the RTT estimate.
+\subsection{Estimands and uncertainty}
+The primary contrast pairs F and A on the same worlds. Overlap is the intersection of the labeled user interval and rendered source-audio intervals. The first estimand is the difference of nearest-rank marginal p95 values among genuine interruptions. The second is the difference of false-stop probabilities among noninterruptions. The bootstrap resamples paired worlds within profile and label. The exploratory engineering targets require the upper confidence bounds to fall below $-20$\,ms and $+2$ percentage points, respectively. Each confidence interval describes sampling from the declared synthetic mixture. The design has no independent sample of human conversational intent.
+\section{Exploratory simulation}
+\input{generated/results}
+\input{generated/secondary}
+\subsection{Prospective replication}
+\input{generated/replication}
+\section{WebRTC transport and word evidence}
+Two peers on one host exchange audio tracks and ordered control messages. An isolated UDP forwarder holds traffic on each directional leg. An AudioWorklet detects source markers, and a second tap records decoded audio after the gate. All measured cancellation intervals use a single browser performance clock.
+\input{generated/transport}
+\subsection{Cost of instrumentation}
+\input{generated/costs}
+\subsection{Independent word reference}
+The Free Spoken Digit Dataset provides labeled recordings of isolated digits \cite{fsdd}. One speaker supplied a calibration clip. The held-out sample uses digits two and seven from each of two other speakers. We trim a source amplitude boundary, normalize duration to 480\,ms and distribute four frequency tags across the resulting word. A trailing fence follows it. These manipulations preserve known source support and change natural timing. The early rule accepts the first qualified tag. The guarded rule requires every tag and the fence to reach the sender over the data channel. Conditions include a mid-word gate and an interior hole.
+    
+A separate recorder captures post-gate PCM. Offline analysis aligns a chirp and tests correlation and energy of the low-frequency speech waveform in twelve source windows. It cannot see the condition, receipt stream or gate timing. Signed correlation of at least 0.45 with sufficient energy supplies positive evidence. Insufficient energy across the timing uncertainty interval supplies negative evidence. Ambiguous cases retain their own category. This operational reference has 40\,ms windows and a 45\,ms alignment tolerance. It cannot establish exact sample continuity or semantic intelligibility.
+\input{generated/words}
+\section{External effects}
+A SQLite sender journal and transactional outbox release authorized requests. A separate mock receiver records the operation key in the same transaction as its effect. A restart test loses the response after the receiver commits and retries the same logical operation. We also enumerate five operation classes, four release policies and boolean schedule factors. A completed eligible operation measures progress. Unknown outcomes remain explicit. Compensation depends on the external operation \cite{sagas1987}.
+\input{generated/effects}
+The table describes the specified finite schedules. A payment system or another provider would need its own deduplication, reconciliation and authorization contract. Neither a prefix proof nor conversation rollback can undo an irreversible effect.
+\section{Discussion and threats to validity}
+The adaptive rule failed the joint criterion on the synthetic workload. Quantile differences reflect the whole stopping rule. The delay ablation isolates a much smaller component. Stationary likelihoods, RTT-based one-way delay and a fixed action cost limit external validity. The finite-horizon argument gives a counterexample to a universal monotonicity claim and leaves more general sufficient conditions open.
+    
+The receiver study has few speakers, digits, delay regimes and hosts. A single reference waveform can produce ambiguous matches after codec or timing changes. Receipt tones can survive loss of the speech they accompany. An audio-graph observation precedes hardware buffering; physical rendering and human comprehension require independent measurements. The proof constrains trusted ranges; it does not supply that trust.
+\section{Reproducibility and disclosures}
+The artifact ships the waveform fixtures with attribution, raw recordings, trial plans, scored windows, receipt journals, the sealed synthetic cohort and the scripts that regenerate each table. The generated evidence index records run IDs and input hashes. Source recordings and derivative digit audio carry the FSDD attribution and share-alike terms. An AI coding assistant contributed software, analyses and manuscript text. Independent review and final author responsibility remain outstanding.
+\section{Conclusion}
+The measured controller operating point gives no support for an improvement under this workload. A conservative prefix can prevent unsupported retention if the client can certify its source ranges. The digit study makes that premise testable at a specific graph boundary, including a case where markers and speech can disagree.
+\bibliographystyle{plain}
+\bibliography{references}
+\end{document}

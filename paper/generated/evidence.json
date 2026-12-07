@@ -1,0 +1,32 @@
+{
+  "simulation": "exploratory-366bde960f72",
+  "sources": {
+    "experiments/analysis/exploratory-366bde960f72/secondary.json": "c510d3f53906ec9020114ffccd3efee55187155df8d7c3cabdc816476f693ba1",
+    "experiments/analysis/tool-factorial.csv": "d7c6c3ad5e0fbecfcf91e0f9f99af1bfab3ddb280866bd4b9617397060a700a1",
+    "experiments/manifests/exploratory-366bde960f72.json": "1562cfa5bdcabfbadfa1abfbfcc9996fc6bd025b9e9c8808a8602b3695238a57",
+    "experiments/results/exploratory-366bde960f72/sessions.csv.gz": "110cf34437ee7a425af910b1a16e6b115f518380e0a2197dfa1e8a4fa57fe629",
+    "experiments/word-trials/evaluation-44ab300da8b8/plan.json": "c03bfb0c4f92ff322e8ed91e3d091f2247c6d1029f66f3700c288c4a17b1d49e",
+    "experiments/word-trials/evaluation-44ab300da8b8/reference.json": "75df74c6024990781798ee72c9354a097a2fffe1344781900efcfb46a3a4e41b",
+    "experiments/word-trials/evaluation-44ab300da8b8/scores.csv": "cf5b46c353e664ae9bb09619063a5b2ee626107ff3afcdf75440a2d7f30ec098",
+    "experiments/word-trials/evaluation-44ab300da8b8/summary.json": "65e9a408c26e5a3c9397f5e423dd70e114d4f516aec1c4755dfc575af9e8f26e",
+    "testbed/traces/validation-0-0-0.json": "476e0f5931d29725421e5b9e69c572dbe06cda250c6f9b1cde894f4922294e34",
+    "testbed/traces/validation-0-0-0.wav": "c7fa27f63917c8fbefbbfca3b2322c4c64e9f00135fdfd4544794a297b013ff6",
+    "testbed/traces/validation-0-20-80.json": "57d6bf6e0c1ca97e9da1e0a6173fb9fdd3f3d31b030cbd98d8adb0ccb9a7b27b",
+    "testbed/traces/validation-0-20-80.wav": "60ef1f2b0eeffd5411e6ee5ee70f844e2c9e104452dea421d0cab65c4924f7de",
+    "testbed/traces/validation-0-80-20.json": "f9f8525e675effbb4cbd555d149e4456fdd697c17e3e7b24a0ec89f64b53890b",
+    "testbed/traces/validation-0-80-20.wav": "2f36fbab2dc6f1ef080904ca00331ee4ee9b3ba86938800599b27761b7fb828e",
+    "testbed/traces/validation-1-0-0.json": "eec546d09dc54ce79eabbcb8929ae0ef25080cadcb4c23bf3d05445bb0db2ed5",
+    "testbed/traces/validation-1-0-0.wav": "72a8fd9ad580bfc89b58b9d7d4e18036f4cc1af28742567683e68cb93e7efbbe",
+    "testbed/traces/validation-1-20-80.json": "cbdbba819e8510894b096c80520b555ae665a96a8b44cd9247103445ac762075",
+    "testbed/traces/validation-1-20-80.wav": "61a58b8cad07aabb4aec230cd5ea1929f82e5fb1433c49ea6ad13d4255c2dc9a",
+    "testbed/traces/validation-1-80-20.json": "694271dc4d4fa04eba1d3f9658bd011f4b18b9a39239afa49270629fb43fb20c",
+    "testbed/traces/validation-1-80-20.wav": "bfa8a540c4249f1c41211dff158aad1c11326e23e16a44f1141dc5c36c204852",
+    "testbed/traces/validation-2-0-0.json": "6ae8ced1341f54efefd409236e868743f4fd90bcf3b191bd1baf50c173828ef1",
+    "testbed/traces/validation-2-0-0.wav": "8e3783166f90f2a0725d0076f4553604476f57f5af45fe8d85f211850613c67e",
+    "testbed/traces/validation-2-20-80.json": "a42dc1e417e1a8304f53c08d08aced8ac97fcc0da04b19b189484efba5f33c13",
+    "testbed/traces/validation-2-20-80.wav": "227ec7971316856ce0fa34dff58a8bba8dd0a4c98cc576458cbd85c3c93292bb",
+    "testbed/traces/validation-2-80-20.json": "5df974f9586406bee60f8f02c0f5605be1d28c922baea53d14eb5748a4dbeb4f",
+    "testbed/traces/validation-2-80-20.wav": "def7fc3f445ce2365c6e1d53cdb153ea15056af8ef59d47a52e787b2b9f221f6"
+  },
+  "word_study": "evaluation-44ab300da8b8"
+}

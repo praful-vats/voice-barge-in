@@ -1,0 +1,64 @@
+\begin{thebibliography}{10}
+
+\bibitem{bekal2022}
+Dhanush Bekal, Sundararajan Srinivasan, Srikanth Ronanki, Sravan Bodapati, and
+  Katrin Kirchhoff.
+\newblock Contextual acoustic barge-in classification for spoken dialog
+  systems.
+\newblock Interspeech, 2022.
+
+\bibitem{ekstedt2022}
+Erik Ekstedt and Gabriel Skantze.
+\newblock Voice activity projection: Self-supervised learning of turn-taking
+  events.
+\newblock Interspeech, 2022.
+
+\bibitem{fsdd}
+{Free Spoken Digit Dataset contributors}.
+\newblock Free spoken digit dataset.
+\newblock Pinned revision 26eb9aa, accessed December 2026.
+
+\bibitem{sagas1987}
+Hector Garcia-Molina and Kenneth Salem.
+\newblock Sagas.
+\newblock SIGMOD, 1987.
+
+\bibitem{lamport1978}
+Leslie Lamport.
+\newblock Time, clocks, and the ordering of events in a distributed system.
+\newblock Communications of the ACM, 1978.
+
+\bibitem{lin2025}
+Guan-Ting Lin, Shih-Yun~Shan Kuan, Qirui Wang, Jiachen Lian, Tingle Li, Shinji
+  Watanabe, and Hung yi~Lee.
+\newblock Full-duplex-bench v1.5: Evaluating overlap handling for full-duplex
+  speech models.
+\newblock arXiv:2507.23159, version 4, 2025.
+
+\bibitem{livekit}
+{LiveKit}.
+\newblock Agents: Voice agent activity implementation.
+\newblock Source revision 6598cbc.
+
+\bibitem{realtime}
+{OpenAI}.
+\newblock Realtime conversations.
+\newblock Developer documentation, accessed December 2026.
+
+\bibitem{pipecat}
+{Pipecat contributors}.
+\newblock Inworld text-to-speech service implementation.
+\newblock Source revision f1e675f.
+
+\bibitem{schlangen2009}
+David Schlangen and Gabriel Skantze.
+\newblock A general, abstract model of incremental dialogue processing.
+\newblock EACL, 2009.
+
+\bibitem{selfridge2013}
+Ethan Selfridge, Iker Arizmendi, Peter Heeman, and Jason Williams.
+\newblock Continuously predicting and processing barge-in during a live spoken
+  dialogue task.
+\newblock SIGDIAL, 2013.
+
+\end{thebibliography}

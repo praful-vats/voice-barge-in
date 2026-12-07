@@ -1,0 +1,14 @@
+gate,evidence,verified_boundary,remaining
+G01,research/FRAMEWORK_COMPARISON.md,pinned LiveKit and Pipecat source plus verified primary records,systematic search coverage
+G02,research/MATHEMATICAL_MODEL.md,finite delay model and observed software boundary,physical clock calibration
+G03,formal/check_models.py,exact arithmetic and bounded enumeration,independent review
+G04,tests/test_core.py,11 profiles and telemetry parity,independent transition implementation
+G05,experiments/manifests/replication-3e4c1ebbbd30.json,eight matched policy arms,ecological validation
+G06,experiments/word-trials/evaluation-44ab300da8b8/reference.json,explicit audio uncertainty and scoped prefix,device output
+G07,testbed/traces/causal-bridge-01.json,local browser-to-tool transaction,provider-specific real effects
+G08,experiments/manifests/replication-plan-bf6f11644407-result.json,frozen disjoint seed study,empirical operating margins
+G09,experiments/analysis/webrtc-validation.csv,bidirectional measured UDP legs and recording,Linux kernel test
+G10,dashboard/check.cjs,interactive cohort and measured word drilldown,model pipeline instrumentation
+G11,experiments/manifests/verification/full-4dba6eb8e45f/receipt.json,clean technical reproduction and exact sources,independent host
+G12,research/ADVERSARIAL_FOLLOWUP.md,compiled and internally reviewed,external review
+G13,docs/ARXIV_SUBMISSION_CHECKLIST.md,private TeX package compiled,author approval

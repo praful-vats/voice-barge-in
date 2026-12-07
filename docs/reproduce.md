@@ -1,0 +1,9 @@
+# Reproduce the working paper
+
+Use Python 3.12, Git, NumPy and ReportLab at the versions in requirements-analysis.txt. The Python driver accepts the same commands on PowerShell and POSIX. A full replay runs 160,000 policy results on this machine and uses a temporary clean working directory. Its receipt is written under experiments/manifests/verification/full-*/ even after failure. Historical failures remain available.
+
+On Windows set DCVC_TECTONIC to the path of tectonic.exe if it is outside PATH. TECTONIC_CACHE_DIR may point to an existing local cache; the driver also recognizes the voice-tex-bundle directory under the user temp directory. DCVC_TEX_BUNDLE accepts a local bundle or the pinned provider URL. For a fresh installation, provision the bundle with a normal online Tectonic paper build first. Offline full reproduction uses --only-cached and preserves errors if resources are missing.
+
+Run python scripts/workflow.py reproduce --tier full. The script verifies both decompressed canonical CSV streams, regenerates the bootstrap analysis, tests the receipt reference against saved audio, rebuilds the manuscript and compiles newly extracted TeX sources. Run python scripts/audit_checkpoint.py to compare the installed outputs with the receipt. The private archive is manuscript-source.zip under that receipt's directory. Date metadata in regenerated PDFs can vary between runs; canonical simulation rows and scored observations must agree.
+
+Browser capture needs Node, Playwright and an installed Chromium-based browser. Use the npm manifest in testbed/ or set NODE_PATH to the installed Playwright modules. BROWSER_CHANNEL defaults to msedge. DCVC_PYTHON sets the Python worker executable for measured calls. Run node dashboard/check.cjs for the interactive audit. Testbed protocols and corpus terms are under testbed/ and datasets/fsdd/. The release checker separately checks author and scientific obligations.

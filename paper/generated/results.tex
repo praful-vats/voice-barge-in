@@ -1,0 +1,16 @@
+\begin{tabular}{lrrr}\toprule
+Method & Overlap p50 (ms) & Overlap p95 (ms) & False stops (\%)\\\midrule
+A & 169 & 360 & 28.2\\
+B & 194 & 365 & 19.3\\
+C & 214 & 440 & 12.3\\
+D & 159 & 340 & 37.9\\
+E & 52 & 192 & 37.4\\
+F & 151 & 412 & 42.6\\
+F-blind & 151 & 412 & 42.6\\
+oracle & 12 & 12 & 0.0\\
+\bottomrule\end{tabular}
+\par
+Adaptive minus fixed (overlap ms): 52.0 ms (paired bootstrap 95\% interval 40.0 to 62.0; 5570 worlds).
+Adaptive minus fixed (false stop): 14.4 percentage points (paired bootstrap 95\% interval 13.1 to 15.7; 4430 worlds).
+\par\includegraphics[width=.88\linewidth]{generated/operating-points.pdf}
+\par Run \texttt{exploratory-366bde960f72}.

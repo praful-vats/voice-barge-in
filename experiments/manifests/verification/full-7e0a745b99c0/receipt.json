@@ -1,0 +1,135 @@
+{
+  "started": "2026-12-05T02:40:13.418829+00:00",
+  "state": "passed",
+  "steps": [
+    {
+      "command": [
+        "python",
+        "scripts/workflow.py",
+        "test"
+      ],
+      "exit": 0,
+      "log": "00.log",
+      "sha256": "16424b8811c2ba77fe06cadd9b338cf01cb751415895bd1eff48804b614a58e2"
+    },
+    {
+      "command": [
+        "python",
+        "scripts/workflow.py",
+        "formal-check"
+      ],
+      "exit": 0,
+      "log": "01.log",
+      "sha256": "edad037c2d3f6a06b5866021a305e226e8ea023956c780ef671a42a809e86ece"
+    },
+    {
+      "command": [
+        "python",
+        "scripts/workflow.py",
+        "benchmark",
+        "--freeze"
+      ],
+      "exit": 0,
+      "log": "02.log",
+      "sha256": "34086f1d501d2a53883d8c88cbafbd18becc5dbfda55eb6bf05026155e20ba70"
+    },
+    {
+      "command": [
+        "python",
+        "scripts/workflow.py",
+        "benchmark",
+        "--run-frozen",
+        "C:\\Users\\ishuv\\AppData\\Local\\Temp\\dcvc-clean-r06ol8o7\\research\\experiments\\manifests\\freeze-7123c0bb3722e8bf.json"
+      ],
+      "exit": 0,
+      "log": "03.log",
+      "sha256": "2735c3fcbb69f23b36b5eac4d0a925f8c3b78183ba834d108a8a3422afd62aa2"
+    },
+    {
+      "command": [
+        "python",
+        "testbed/words/run.py",
+        "score",
+        "experiments/word-trials/evaluation-44ab300da8b8"
+      ],
+      "exit": 0,
+      "log": "04.log",
+      "sha256": "9c5f4bb9afd9263c2f266b38e3655a36dcf7d8087335b29e5a3b5e47683e945b"
+    },
+    {
+      "command": [
+        "python",
+        "experiments/analysis/transport.py"
+      ],
+      "exit": 0,
+      "log": "05.log",
+      "sha256": "5675f40fa7a89778fc1aa098c3ba4fcc4794be9dc9d79f559f9a1a7fb0fa9f3f"
+    },
+    {
+      "command": [
+        "python",
+        "experiments/analysis/tool_study.py"
+      ],
+      "exit": 0,
+      "log": "06.log",
+      "sha256": "e70b3696cd6e5ba1841aeb3a8e1e5d6bb572050ae88aa03a4dfb965e42ee24a3"
+    },
+    {
+      "command": [
+        "python",
+        "experiments/analysis/paper_assets.py",
+        "experiments/manifests/exploratory-366bde960f72.json"
+      ],
+      "exit": 0,
+      "log": "07.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "python",
+        "experiments/analysis/supplement.py",
+        "experiments/manifests/exploratory-366bde960f72.json",
+        "experiments/word-trials/evaluation-44ab300da8b8"
+      ],
+      "exit": 0,
+      "log": "08.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "python",
+        "experiments/analysis/figures_extra.py",
+        "experiments/manifests/exploratory-366bde960f72.json"
+      ],
+      "exit": 0,
+      "log": "09.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "python",
+        "scripts/workflow.py",
+        "paper"
+      ],
+      "exit": 0,
+      "log": "10.log",
+      "sha256": "c60e2e6ebda40f8c07812213ac3ac67b20eb373a2a8e60d4f7688b7095b6927b"
+    }
+  ],
+  "canonical_csv_sha256": "31e43aea4f4a817e133b7ff4a18fa7931aa6bc3a3ae681621f7d0324b5f6f218",
+  "rows": 80000,
+  "published_run": "exploratory-366bde960f72",
+  "replayed_run": "exploratory-5a8a62c4222b",
+  "rebuilt": {
+    "paper/build/main.pdf": "6112ebedd147e0c7d519c3a197550647fec3f2cf35e0e1ea12fa4e5f0cdd9010",
+    "paper/build/main.bbl": "65199f04809814989851ee09a3406fea643896c1fb53cb671042b36d285cf839",
+    "paper/generated/results.tex": "bb9e0c7cc66c4d5be9930d704f2a5d5bd684ba3242b327cff28f97b269542f85",
+    "paper/generated/secondary.tex": "dc0c280787b49aae4889d88b891c3f6108600b2550b3d157c8575ef6f5a7a87a",
+    "paper/generated/words.tex": "eb48660a689cf019b4ef5df7bba6716931a01678c6e81429e0b2c7da800225b4",
+    "paper/generated/transport.tex": "6cd2783ab2fd8c0435dca37214be81a556368a25bb42edfdc7f516caab9a4be9",
+    "paper/generated/effects.tex": "d52e00dec18764d98062011bac1617fd275a87a7543c28f2fff8a9d807b388b9",
+    "paper/generated/evidence.json": "f9f248fadd6df1a12b8575193df91071654d3fd09769b4b428a7de44e73e97a5",
+    "paper/claim_index.csv": "88a06285c30a7e68f69cb840fa1d9d7c369c235d05dede3c003f0fe50049843f"
+  },
+  "ended": "2026-12-05T02:41:30.778414+00:00"
+}

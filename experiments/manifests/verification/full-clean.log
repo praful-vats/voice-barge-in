@@ -1,0 +1,70 @@
+test_ack_permutation (test_core.Core.test_ack_permutation) ... ok
+test_hole_and_partial (test_core.Core.test_hole_and_partial) ... ok
+test_overlap_fixture (test_core.Core.test_overlap_fixture) ... ok
+test_receiver_crash (test_core.Core.test_receiver_crash) ... ok
+test_telemetry_parity (test_core.Core.test_telemetry_parity) ... ok
+test_unapproved_and_cancelled (test_core.Core.test_unapproved_and_cancelled) ... ok
+test_conservative_oracle (test_inference.Inference.test_conservative_oracle) ... ok
+test_one_step (test_inference.Inference.test_one_step) ... ok
+test_prefix_causality (test_inference.Inference.test_prefix_causality) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.728s
+
+OK
+{
+  "delay_risks": [
+    [
+      "0",
+      "2/5",
+      "3/5",
+      "stop"
+    ],
+    [
+      "3/2",
+      "13/10",
+      "6/5",
+      "wait"
+    ]
+  ],
+  "receipt_cases": 168,
+  "negative_control": {
+    "rendered": [
+      3
+    ],
+    "received": [
+      3
+    ],
+    "wrong_end": 4
+  }
+}
+C:\Users\ishuv\AppData\Local\Temp\dcvc-repro-636f1922e28e422893be1659335c34d0\experiments\figures\exploratory-a18df7ca68d3
+Canonical replay verified: exploratory-a18df7ca68d3
+9 captured; 9 exact marker-set agreements
+640 scripted cases; conditional on the specified schedule and receiver contract
+
+thread 'main' (13776) panicked at src\config.rs:154:18:
+called `Result::unwrap()` on an `Err` value: this bundle isn't cached, and we couldn't get it from the internet. Error: error sending request for url (https://relay.fullyjustified.net/default_bundle_v33.tar.index.gz)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+Traceback (most recent call last):
+  File "C:\Users\ishuv\AppData\Local\Temp\dcvc-repro-636f1922e28e422893be1659335c34d0\scripts\workflow.py", line 80, in <module>
+    if __name__=='__main__':cli()
+                            ^^^^^
+  File "C:\Users\ishuv\AppData\Local\Temp\dcvc-repro-636f1922e28e422893be1659335c34d0\scripts\workflow.py", line 60, in cli
+    call(['tectonic','--outdir',ROOT/'paper/build',ROOT/'paper/main.tex'])
+  File "C:\Users\ishuv\AppData\Local\Temp\dcvc-repro-636f1922e28e422893be1659335c34d0\scripts\workflow.py", line 12, in call
+    subprocess.run([str(x) for x in args],cwd=ROOT,check=True)
+  File "C:\Users\ishuv\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['tectonic', '--outdir', 'C:\\Users\\ishuv\\AppData\\Local\\Temp\\dcvc-repro-636f1922e28e422893be1659335c34d0\\paper\\build', 'C:\\Users\\ishuv\\AppData\\Local\\Temp\\dcvc-repro-636f1922e28e422893be1659335c34d0\\paper\\main.tex']' returned non-zero exit status 101.
+Traceback (most recent call last):
+  File "C:\Users\ishuv\AppData\Local\Temp\dcvc-repro-636f1922e28e422893be1659335c34d0\scripts\workflow.py", line 80, in <module>
+    if __name__=='__main__':cli()
+                            ^^^^^
+  File "C:\Users\ishuv\AppData\Local\Temp\dcvc-repro-636f1922e28e422893be1659335c34d0\scripts\workflow.py", line 78, in cli
+    call([sys.executable,__file__,'paper'])
+  File "C:\Users\ishuv\AppData\Local\Temp\dcvc-repro-636f1922e28e422893be1659335c34d0\scripts\workflow.py", line 12, in call
+    subprocess.run([str(x) for x in args],cwd=ROOT,check=True)
+  File "C:\Users\ishuv\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['C:\\Users\\ishuv\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe', 'C:\\Users\\ishuv\\AppData\\Local\\Temp\\dcvc-repro-636f1922e28e422893be1659335c34d0\\scripts\\workflow.py', 'paper']' returned non-zero exit status 1.
