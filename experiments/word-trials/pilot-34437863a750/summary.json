@@ -1,0 +1,18 @@
+{
+  "complete": 2,
+  "early": {
+    "unsupported": 2,
+    "withheld": 0
+  },
+  "guarded": {
+    "unsupported": 1,
+    "withheld": 0
+  },
+  "incomplete": 3,
+  "indeterminate": 1,
+  "plan_sha256": "326c4bb12bb572477aa20006a1969a6b7246d06b4d28478e34870bc1a086d6bb",
+  "planned": 6,
+  "scores_sha256": "2183770fe6e56fe2f28ada8b55b7ec1babfeacf549643b9b9c7f0abba5c78df9",
+  "study": "pilot-34437863a750",
+  "unrecorded": 0
+}

@@ -1,0 +1,4 @@
+id,origin,contents,redistribution,limits
+DCVC-formants,testbed/assets.py,synthetic phoneme and pilot signals,generated in this repository,no human voice or speaker labels
+DCVC-features,simulator.py,synthetic binary cue process,regenerable,not a trained speech classifier
+FSDD-words,datasets/fsdd,5 labeled isolated digit recordings,CC BY-SA 4.0 see datasets/fsdd/ATTRIBUTION.md,one pilot clip and four held-out clips plus labeled derivatives

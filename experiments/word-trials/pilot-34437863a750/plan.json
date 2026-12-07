@@ -1,0 +1,56 @@
+{
+  "inputs": {
+    "datasets/fsdd/1_jackson_5.wav": "4d07c2dc3cf4c601fe13e0d75f389543254fbbf1ac9ee0e66654c0c8088d9380",
+    "datasets/fsdd/2_nicolas_0.wav": "e55aea8bd4d83d0ae4de1b5a4b67a613f17aa00406cd726c352a061001308beb",
+    "datasets/fsdd/2_theo_0.wav": "226a6abb912b3f1039a66f472748fb155cff0da00f3f2a7c091b74f937803a29",
+    "datasets/fsdd/7_nicolas_0.wav": "615dc2a2ba6e915521151479bbec3724bd1f5e0c839bb57b693c45f897a174a3",
+    "datasets/fsdd/7_theo_0.wav": "3074f5a5db8a3588bc8616c5888fa25bbac2c71728d14a6b413baf89d779ef70",
+    "testbed/client/probe.js": "1852b96f0c5ec3c2ee06a8282c48b093c14fb463083493df02858681e453ce30",
+    "testbed/words/PROTOCOL.md": "beaf17ecaf574eb075122595ac0ee3edaa0111be0933ca99afcc454e5c68108c",
+    "testbed/words/browser.js": "88c95bea4bf893b6fd257de628fbd9b4c313def27af6f45826815d65a8d1d7f1",
+    "testbed/words/capture.cjs": "c159ecfb0395bbbc80f7b82769a6c5cbaf4dc39a1a93fae44b2e20ae57f82f5c",
+    "testbed/words/gate.js": "0b980e90d722445f086fe20aa43ecd567c31ce9099ef173fd10de4d769bf55a3",
+    "testbed/words/run.py": "164519055aec33878cbf12e93f4bb83cec3ca532dc681b29f8339f95cfd3fcd4",
+    "testbed/words/study.py": "50b6d5b6c7a83732feb813e2198effbb8a8094ac763bc230177e68645203f392"
+  },
+  "protocol": "WORD-GRAPH-1",
+  "stage": "pilot",
+  "trials": [
+    {
+      "condition": "mid",
+      "id": "trial-00",
+      "label": "1_jackson_5",
+      "stimulus_sha256": "c061a0e2755b91a42af6019f52c746c59c1422814d7e5743f2852b9007cbd7a6"
+    },
+    {
+      "condition": "before",
+      "id": "trial-01",
+      "label": "1_jackson_5",
+      "stimulus_sha256": "c061a0e2755b91a42af6019f52c746c59c1422814d7e5743f2852b9007cbd7a6"
+    },
+    {
+      "condition": "fence-loss",
+      "id": "trial-02",
+      "label": "1_jackson_5",
+      "stimulus_sha256": "c061a0e2755b91a42af6019f52c746c59c1422814d7e5743f2852b9007cbd7a6"
+    },
+    {
+      "condition": "pilots-only",
+      "id": "trial-03",
+      "label": "1_jackson_5",
+      "stimulus_sha256": "e74f29c89008d407bb32e897f3907fcbd1b437bf8b95b08e3233f22258764454"
+    },
+    {
+      "condition": "hole",
+      "id": "trial-04",
+      "label": "1_jackson_5",
+      "stimulus_sha256": "c061a0e2755b91a42af6019f52c746c59c1422814d7e5743f2852b9007cbd7a6"
+    },
+    {
+      "condition": "pass",
+      "id": "trial-05",
+      "label": "1_jackson_5",
+      "stimulus_sha256": "c061a0e2755b91a42af6019f52c746c59c1422814d7e5743f2852b9007cbd7a6"
+    }
+  ]
+}

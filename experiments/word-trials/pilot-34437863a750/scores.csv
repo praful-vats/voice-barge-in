@@ -1,0 +1,7 @@
+condition,id,label,stimulus_sha256,reference,early,guarded
+mid,trial-00,1_jackson_5,c061a0e2755b91a42af6019f52c746c59c1422814d7e5743f2852b9007cbd7a6,incomplete,1,0
+before,trial-01,1_jackson_5,c061a0e2755b91a42af6019f52c746c59c1422814d7e5743f2852b9007cbd7a6,incomplete,0,0
+fence-loss,trial-02,1_jackson_5,c061a0e2755b91a42af6019f52c746c59c1422814d7e5743f2852b9007cbd7a6,complete,1,1
+pilots-only,trial-03,1_jackson_5,e74f29c89008d407bb32e897f3907fcbd1b437bf8b95b08e3233f22258764454,incomplete,1,1
+hole,trial-04,1_jackson_5,c061a0e2755b91a42af6019f52c746c59c1422814d7e5743f2852b9007cbd7a6,indeterminate,1,0
+pass,trial-05,1_jackson_5,c061a0e2755b91a42af6019f52c746c59c1422814d7e5743f2852b9007cbd7a6,complete,1,1
